@@ -1,1 +1,2 @@
 # PPWL-TUBES-QUORA
+Link Dokumen: https://docs.google.com/document/d/1PveuMRmrwUbKDABrM5Hg0RHktyWukysItPl0LDUUYrY/edit?usp=sharing
